@@ -172,9 +172,9 @@ node -v
 
 ## 📄 License & Maintainers
 
-No license file is included. Add a `LICENSE` (for example MIT) if you plan to open-source this.
+`LICENSE` .
 
-Maintainer: `Yashwanth11222006`
+Maintainer: `yashwanth_maram`
 
 ---
 
